@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claudio Supermercados</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logotipo.png">
+
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">Claudio Supermercados</div>
+
+        <nav class="menu">
+            <a href="#promocoes">Promoções</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#pedido">Pedido</a>
+        </nav>
+
+        <button id="btn-carrinho" class="btn-cart">🛒 Carrinho</button>
+    </header>
+
+    <!-- CARROSSEL -->
+    <section class="carrossel" id="promocoes">
+        <div class="carrossel-container">
+            <div class="slide ativo">
+                <h2>Promoções da Semana!</h2>
+                <p>Ofertas especiais em todos os setores.</p>
+            </div>
+
+            <div class="slide">
+                <h2>Leve 3 e Pague 2</h2>
+                <p>Válido para produtos selecionados.</p>
+            </div>
+
+            <div class="slide">
+                <h2>Dia do Hortifruti</h2>
+                <p>Frutas e legumes com até 30% de desconto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="produtos-section">
+        <h2 class="titulo">Produtos em Destaque</h2>
+
+        <div class="produtos-grid">
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="arroz.jpeg" alt="Arroz">
+                </div>
+                <h3>Arroz Tipo 1 - 5kg</h3>
+                <p class="preco">R$ 19,90</p>
+                <button class="btn" onclick="addCarrinho('Arroz Tipo 1 - 5kg', 19.90)">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="feijao.jpeg" alt="Feijão">
+                </div>
+                <h3>Feijão Carioca - 1kg</h3>
+                <p class="preco">R$ 7,50</p>
+                <button class="btn" onclick="addCarrinho('Feijão Carioca - 1kg', 7.50)">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="https://via.placeholder.com/200" alt="Açúcar">
+                </div>
+                <h3>Açúcar Cristal - 1kg</h3>
+                <p class="preco">R$ 3,99</p>
+                <button class="btn" onclick="addCarrinho('Açúcar Cristal - 1kg', 3.99)">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="https://via.placeholder.com/200" alt="Óleo">
+                </div>
+                <h3>Óleo de Soja - 900ml</h3>
+                <p class="preco">R$ 5,49</p>
+                <button class="btn" onclick="addCarrinho('Óleo de Soja - 900ml', 5.49)">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="https://via.placeholder.com/200" alt="Óleo">
+                </div>
+                <h3>Chocolate Bis - 100g</h3>
+                <p class="preco">R$ 5,49</p>
+                <button class="btn" onclick="addCarrinho('Óleo de Soja - 900ml', 5.49)">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="https://via.placeholder.com/200" alt="Óleo">
+                </div>
+                <h3>Café Pilão - 500g</h3>
+                <p class="preco">R$ 5,49</p>
+                <button class="btn" onclick="addCarrinho('Óleo de Soja - 900ml', 5.49)">Adicionar ao Carrinho</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PEDIDO -->
+    <section id="pedido" class="pedido-section">
+        <h2 class="titulo">Finalizar Pedido</h2>
+
+        <form id="form-pedido" class="pedido-form">
+            <input type="text" placeholder="Nome completo" required>
+            <input type="text" placeholder="Endereço completo" required>
+            <input type="text" placeholder="Telefone" required>
+            <button type="submit" class="btn grande">Enviar Pedido</button>
+        </form>
+    </section>
+
+    <!-- CARRINHO -->
+    <aside id="carrinho" class="carrinho">
+        <h3>Seu Carrinho</h3>
+        <ul id="lista-carrinho"></ul>
+        <p class="total">Total: R$ <span id="total">0.00</span></p>
+        <button id="fechar-carrinho" class="btn remover">Fechar</button>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>Claudio Supermercados</h3>
+                <p>Qualidade, preço baixo e atendimento de confiança.</p>
+                <p><strong>Endereço:</strong> Rua Exemplo, 123 - São Paulo/SP</p>
+                <p><strong>Horário:</strong> 7h às 22h – Todos os dias</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <a href="#promocoes">Promoções</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#pedido">Fazer Pedido</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>📞 (11) 99999-9999</p>
+                <p>📧 atendimento@claudiosuper.com</p>
+
+                <div class="social">
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968764.png" alt="Facebook"></a>
+                    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384023.png" alt="WhatsApp"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Claudio Supermercados — Todos os direitos reservados.
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

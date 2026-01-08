@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --vermelho: #e63946;
+    --amarelo: #ffce00;
+    --verde: #2a9d8f;
+    --cinza: #f5f5f5;
+    --preto: #222;
+}
+
+/* HEADER */
+.header {
+    background: var(--vermelho);
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+.btn-cart {
+    background: var(--amarelo);
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/* CARROSSEL */
+.carrossel {
+    background: var(--cinza);
+    padding: 40px 0;
+}
+
+.carrossel-container {
+    width: 100%;
+    text-align: center;
+}
+
+.slide {
+    display: none;
+    font-size: 22px;
+}
+
+.slide.ativo {
+    display: block;
+}
+
+.slide h2 {
+    color: var(--vermelho);
+    font-size: 32px;
+}
+
+.slide p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* PRODUTOS */
+.produtos-section {
+    padding: 40px 20px;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.produtos-grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* CAIXA DA IMAGEM */
+.img-box {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #eee;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.preco {
+    color: var(--verde);
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.btn {
+    background: var(--vermelho);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn.grande {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn.remover {
+    background: #333;
+}
+
+/* FORMULARIO */
+.pedido-section {
+    background: var(--cinza);
+    padding: 40px 20px;
+}
+
+.pedido-form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.pedido-form input {
+    margin-bottom: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+/* CARRINHO */
+.carrinho {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 320px;
+    height: 100%;
+    background: white;
+    border-left: 3px solid var(--vermelho);
+    padding: 20px;
+    transition: .4s;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+}
+
+.carrinho.ativo {
+    right: 0;
+}
+
+.total {
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    background: var(--preto);
+    color: white;
+    margin-top: 40px;
+    padding: 40px 20px 10px;
+    font-size: 14px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.footer-col a {
+    color: #ccc;
+    display: block;
+    text-decoration: none;
+    margin: 5px 0;
+    transition: .3s;
+}
+
+.footer-col a:hover {
+    color: var(--amarelo);
+}
+
+.social {
+    margin-top: 10px;
+    display: flex;
+    gap: 12px;
+}
+
+.social img {
+    width: 28px;
+    filter: brightness(0) invert(1);
+    transition: .3s;
+}
+
+.social img:hover {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid #444;
+    color: #aaa;
+    font-size: 13px;
+}
